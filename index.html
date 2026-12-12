@@ -1,0 +1,274 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Yalile Robin | Creative Portfolio</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVEGACIÓN -->
+    <nav class="navbar">
+
+        <a href="#" class="logo">YR<span>.</span></a>
+
+        <p class="nav-label">PORTFOLIO PERSONAL / 2026</p>
+
+        <a href="TU-LINK-DE-LINKEDIN"
+           target="_blank"
+           class="nav-link">
+            LINKEDIN ↗
+        </a>
+
+    </nav>
+
+
+    <!-- PRESENTACIÓN -->
+    <main>
+
+        <section class="hero">
+
+            <div class="hero-top">
+                <span>HOLA, SOY YALILE ROBIN</span>
+                <span>ARGENTINA · CÓRDOBA</span>
+            </div>
+
+
+            <div class="hero-content">
+
+                <!-- TEXTO PRINCIPAL -->
+                <div class="hero-text">
+
+                    <p class="eyebrow">
+                        DOCENCIA · ARTE · TECNOLOGÍA
+                    </p>
+
+                    <h1>
+                        Creo ideas.<br>
+                        Conecto mundos.<br>
+                        <span>Transformo</span>
+                    </h1>
+
+
+                    <!-- PALABRAS ANIMADAS -->
+                    <div class="rotating-line">
+
+                        <span class="rotating-label">
+                            A través de
+                        </span>
+
+                        <div class="word-window">
+
+                            <span id="changing-word">
+                                educación
+                            </span>
+
+                        </div>
+
+                    </div>
+
+
+                    <p class="description">
+                        Soy docente, artista plástica y auxiliar de
+                        programación. Exploro el encuentro entre
+                        creatividad, arte y tecnología para crear,
+                        enseñar y comunicar.
+                    </p>
+
+
+                    <!-- BOTONES -->
+                    <div class="actions">
+
+                        <a href="TU-LINK-DE-FIGMA"
+                           target="_blank"
+                           class="button-primary">
+                            CONOCEME <span>↗</span>
+                        </a>
+
+                        <a href="https://www.linkedin.com/in/yalile-robin-788816247/"
+                           target="_blank"
+                           class="button-secondary">
+                            LINKEDIN
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+                <!-- COMPOSICIÓN GRÁFICA CON FOTOGRAFÍA -->
+                <div class="visual visual-foto">
+
+                    <div class="visual-caption">
+                        <span>CREATIVIDAD</span>
+                        <span>01 — 06</span>
+                    </div>
+
+                    <!-- ELEMENTOS GRÁFICOS -->
+                    <div class="graphic-orbit"></div>
+
+                    <div class="graphic-circle"></div>
+
+                    <div class="graphic-square"></div>
+
+                    <div class="graphic-star">✳</div>
+
+                    <div class="graphic-cross">+</div>
+
+                    <div class="graphic-ring"></div>
+
+
+                    <!-- TARJETA DE FOTOGRAFÍA -->
+                    <div class="photo-card">
+
+                        <img
+                            src="img/perfil-ejemplo.jpg"
+                            alt="Fotografía de Yalile Robin"
+                        >
+
+                        <div class="photo-info">
+
+                            <span>YALILE ROBIN</span>
+
+                            <span>
+                                CREATIVE PROFILE / 2026
+                            </span>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="graphic-caption">
+                        ART / DESIGN / DIGITAL
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- PIE DE HERO -->
+            <div class="hero-bottom">
+
+                <span>CREATIVIDAD SIN LÍMITES</span>
+
+                <span>DESPLAZÁ PARA EXPLORAR ↓</span>
+
+            </div>
+
+        </section>
+
+
+        <!-- ÁREAS PROFESIONALES -->
+        <section class="areas-section">
+
+            <p class="section-label">
+                01 / LO QUE HAGO
+            </p>
+
+            <h2>
+                Diferentes disciplinas.<br>
+                <span>Una misma curiosidad.</span>
+            </h2>
+
+
+            <div class="areas-list">
+
+                <div class="area-item">
+                    <span class="area-number">01</span>
+                    <h3>Artes plásticas y visuales</h3>
+                    <span class="area-symbol">↗</span>
+                </div>
+
+                <div class="area-item">
+                    <span class="area-number">02</span>
+                    <h3>Ilustración y creatividad digital</h3>
+                    <span class="area-symbol">↗</span>
+                </div>
+
+                <div class="area-item">
+                    <span class="area-number">03</span>
+                    <h3>Educación y formación</h3>
+                    <span class="area-symbol">↗</span>
+                </div>
+
+                <div class="area-item">
+                    <span class="area-number">04</span>
+                    <h3>Programación y robótica</h3>
+                    <span class="area-symbol">↗</span>
+                </div>
+
+                <div class="area-item">
+                    <span class="area-number">05</span>
+                    <h3>Diseño UX/UI y web</h3>
+                    <span class="area-symbol">↗</span>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <a href="#" class="logo">YR<span>.</span></a>
+
+        <p>YALILE ROBIN · PORTFOLIO PERSONAL · 2026</p>
+
+        <a href="TU-LINK-DE-LINKEDIN" target="_blank">
+            CONECTEMOS ↗
+        </a>
+
+    </footer>
+
+
+    <!-- ANIMACIÓN DE PALABRAS -->
+    <script>
+
+        const words = [
+            "educación",
+            "artes visuales",
+            "programación",
+            "robótica",
+            "diseño UX/UI",
+            "creatividad"
+        ];
+
+        let currentIndex = 0;
+
+        const changingWord =
+            document.getElementById("changing-word");
+
+        function changeWord() {
+
+            changingWord.classList.add("hide-word");
+
+            setTimeout(() => {
+
+                currentIndex =
+                    (currentIndex + 1) % words.length;
+
+                changingWord.textContent =
+                    words[currentIndex];
+
+                changingWord.classList.remove("hide-word");
+
+            }, 350);
+        }
+
+        setInterval(changeWord, 2200);
+
+    </script>
+
+</body>
+</html>

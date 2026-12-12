@@ -1,0 +1,585 @@
+
+/* =====================================
+   CONFIGURACIÓN GENERAL
+===================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #17121f;
+    color: #f8f3ff;
+}
+
+
+/* =====================================
+   COLORES
+===================================== */
+
+:root {
+    --fondo: #17121f;
+    --violeta: #9b5de5;
+    --lila: #c9a0ff;
+    --magenta: #e45ca8;
+    --blanco: #f8f3ff;
+    --gris: #a69cad;
+}
+
+
+/* =====================================
+   NAVEGACIÓN
+===================================== */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 7%;
+    border-bottom: 1px solid #ffffff20;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: 900;
+    color: white;
+    text-decoration: none;
+    letter-spacing: -2px;
+}
+
+.logo span {
+    color: var(--magenta);
+}
+
+.nav-label {
+    font-size: 11px;
+    letter-spacing: 3px;
+    color: var(--gris);
+}
+
+.nav-link {
+    color: var(--blanco);
+    text-decoration: none;
+    font-size: 12px;
+    letter-spacing: 2px;
+    transition: 0.3s;
+}
+
+.nav-link:hover {
+    color: var(--lila);
+}
+
+
+/* =====================================
+   HERO PRINCIPAL
+===================================== */
+
+.hero {
+    min-height: 690px;
+    padding: 35px 7% 25px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    overflow: hidden;
+    position: relative;
+}
+
+.hero-top,
+.hero-bottom {
+    display: flex;
+    justify-content: space-between;
+    color: var(--gris);
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+.hero-content {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    align-items: center;
+    gap: 30px;
+    padding: 45px 0;
+}
+
+
+/* =====================================
+   TEXTO PRINCIPAL
+===================================== */
+
+.eyebrow {
+    color: var(--magenta);
+    font-size: 12px;
+    letter-spacing: 4px;
+    margin-bottom: 25px;
+}
+
+.hero-text h1 {
+    font-size: clamp(48px, 6vw, 88px);
+    line-height: 1.04;
+    letter-spacing: -5px;
+    font-weight: 800;
+}
+
+.hero-text h1 span {
+    color: var(--lila);
+}
+
+.description {
+    max-width: 470px;
+    margin-top: 28px;
+    color: #c2b9ca;
+    font-size: 16px;
+    line-height: 1.9;
+}
+
+
+/* =====================================
+   TEXTO ANIMADO
+===================================== */
+
+.rotating-line {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-top: 25px;
+    font-size: 20px;
+}
+
+.rotating-label {
+    color: var(--gris);
+}
+
+.word-window {
+    color: var(--magenta);
+    font-weight: bold;
+    min-width: 220px;
+    overflow: hidden;
+}
+
+#changing-word {
+    display: inline-block;
+    transition: opacity 0.35s, transform 0.35s;
+}
+
+.hide-word {
+    opacity: 0;
+    transform: translateY(15px);
+}
+
+
+/* =====================================
+   BOTONES
+===================================== */
+
+.actions {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    margin-top: 35px;
+}
+
+.button-primary {
+    display: inline-block;
+    padding: 15px 25px;
+    background: var(--violeta);
+    color: white;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    transition: 0.3s;
+}
+
+.button-primary span {
+    margin-left: 15px;
+}
+
+.button-primary:hover {
+    background: var(--magenta);
+    transform: translateY(-4px);
+}
+
+.button-secondary {
+    color: white;
+    text-decoration: none;
+    font-size: 12px;
+    letter-spacing: 2px;
+    border-bottom: 1px solid var(--lila);
+    padding-bottom: 7px;
+    transition: 0.3s;
+}
+
+.button-secondary:hover {
+    color: var(--lila);
+}
+
+
+/* =====================================
+   COMPOSICIÓN GRÁFICA
+===================================== */
+
+.visual {
+    position: relative;
+    height: 420px;
+    max-width: 430px;
+    width: 100%;
+    margin: auto;
+}
+
+.visual-caption {
+    position: absolute;
+    top: 5px;
+    left: 0;
+    right: 0;
+    display: flex;
+    justify-content: space-between;
+    color: var(--gris);
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+.graphic-circle {
+    position: absolute;
+    width: 220px;
+    height: 220px;
+    background: linear-gradient(
+        135deg,
+        var(--violeta),
+        var(--magenta)
+    );
+    border-radius: 50%;
+    top: 90px;
+    left: 90px;
+    opacity: 0.9;
+}
+
+.graphic-square {
+    position: absolute;
+    width: 125px;
+    height: 125px;
+    background: var(--lila);
+    transform: rotate(35deg);
+    top: 55px;
+    right: 25px;
+    mix-blend-mode: screen;
+    opacity: 0.75;
+}
+
+.graphic-ring {
+    position: absolute;
+    width: 170px;
+    height: 170px;
+    border: 2px solid var(--magenta);
+    border-radius: 50%;
+    bottom: 35px;
+    left: 35px;
+}
+
+.graphic-orbit {
+    position: absolute;
+    width: 320px;
+    height: 320px;
+    border: 1px solid #c9a0ff70;
+    border-radius: 50%;
+    top: 45px;
+    left: 35px;
+    transform: rotate(-25deg) scaleY(0.55);
+}
+
+.graphic-star {
+    position: absolute;
+    font-size: 65px;
+    color: white;
+    right: 15px;
+    bottom: 70px;
+    animation: rotateStar 15s linear infinite;
+}
+
+.graphic-cross {
+    position: absolute;
+    font-size: 45px;
+    color: var(--magenta);
+    top: 80px;
+    left: 35px;
+}
+
+.graphic-caption {
+    position: absolute;
+    bottom: 5px;
+    right: 0;
+    color: var(--gris);
+    font-size: 10px;
+    letter-spacing: 3px;
+}
+
+@keyframes rotateStar {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+
+/* =====================================
+   TARJETA CON FOTOGRAFÍA
+===================================== */
+
+.visual-foto {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* TARJETA */
+
+.photo-card {
+    position: absolute;
+    z-index: 5;
+    width: 235px;
+    height: 300px;
+    padding: 9px;
+    background: #21192c;
+    border: 1px solid #c9a0ff80;
+    border-radius: 12px;
+    overflow: hidden;
+    transform: rotate(-4deg);
+
+    transition:
+        transform 0.5s ease,
+        box-shadow 0.5s ease,
+        border-color 0.5s ease;
+
+    box-shadow: 0 15px 45px #00000060;
+}
+
+/* EFECTO AL PASAR EL MOUSE */
+
+.photo-card:hover {
+    transform: rotate(0deg) scale(1.10);
+    border-color: var(--magenta);
+    box-shadow: 0 20px 55px #9b5de580;
+}
+
+/* FOTO */
+
+.photo-card img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    border-radius: 7px;
+}
+
+/* INFORMACIÓN SOBRE LA FOTO */
+
+.photo-info {
+    position: absolute;
+    left: 9px;
+    right: 9px;
+    bottom: 9px;
+    padding: 15px 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+
+    background: linear-gradient(
+        transparent,
+        #17121fee
+    );
+
+    color: white;
+}
+
+.photo-info span:first-child {
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.photo-info span:last-child {
+    font-size: 8px;
+    letter-spacing: 2px;
+    color: var(--lila);
+}
+
+
+/* =====================================
+   ÁREAS PROFESIONALES
+===================================== */
+
+.areas-section {
+    padding: 100px 7%;
+    background: #21192c;
+}
+
+.section-label {
+    color: var(--magenta);
+    font-size: 11px;
+    letter-spacing: 3px;
+    margin-bottom: 25px;
+}
+
+.areas-section h2 {
+    font-size: clamp(35px, 5vw, 60px);
+    line-height: 1.15;
+    letter-spacing: -2px;
+    margin-bottom: 55px;
+}
+
+.areas-section h2 span {
+    color: var(--lila);
+}
+
+.areas-list {
+    border-top: 1px solid #ffffff30;
+}
+
+.area-item {
+    display: grid;
+    grid-template-columns: 60px 1fr 40px;
+    align-items: center;
+    padding: 24px 5px;
+    border-bottom: 1px solid #ffffff30;
+    transition: 0.3s;
+}
+
+.area-item:hover {
+    padding-left: 20px;
+    background: #ffffff08;
+}
+
+.area-number {
+    color: var(--magenta);
+    font-size: 12px;
+}
+
+.area-item h3 {
+    font-size: clamp(18px, 2.5vw, 26px);
+    font-weight: 500;
+}
+
+.area-symbol {
+    color: var(--lila);
+    font-size: 22px;
+    text-align: right;
+}
+
+
+/* =====================================
+   FOOTER
+===================================== */
+
+footer {
+    padding: 30px 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-top: 1px solid #ffffff20;
+}
+
+footer p,
+footer a:not(.logo) {
+    font-size: 10px;
+    letter-spacing: 2px;
+    color: var(--gris);
+    text-decoration: none;
+}
+
+
+/* =====================================
+   RESPONSIVE
+===================================== */
+
+@media (max-width: 850px) {
+
+    .hero-content {
+        grid-template-columns: 1fr;
+    }
+
+    .visual {
+        height: 350px;
+        max-width: 380px;
+    }
+
+    .hero-text h1 {
+        font-size: clamp(45px, 10vw, 70px);
+    }
+
+    .photo-card {
+        width: 205px;
+        height: 265px;
+    }
+
+}
+
+
+@media (max-width: 550px) {
+
+    .navbar {
+        padding: 20px 5%;
+    }
+
+    .nav-label {
+        display: none;
+    }
+
+    .hero {
+        padding: 30px 6%;
+    }
+
+    .hero-top,
+    .hero-bottom {
+        font-size: 8px;
+        gap: 15px;
+    }
+
+    .hero-text h1 {
+        letter-spacing: -3px;
+    }
+
+    .rotating-line {
+        font-size: 16px;
+        flex-wrap: wrap;
+    }
+
+    .word-window {
+        min-width: 180px;
+    }
+
+    .description {
+        font-size: 14px;
+    }
+
+    .visual {
+        transform: scale(0.85);
+        transform-origin: center;
+        margin-top: -15px;
+        margin-bottom: -15px;
+    }
+
+    .areas-section {
+        padding: 65px 6%;
+    }
+
+    .area-item {
+        grid-template-columns: 35px 1fr 25px;
+        gap: 10px;
+    }
+
+    footer {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+
+}
